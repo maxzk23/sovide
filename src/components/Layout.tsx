@@ -7,7 +7,7 @@ interface LayoutProps {
 
 const Layout: React.FC<LayoutProps> = ({ children }) => {
     return (
-        <div className="h-screen w-screen bg-soviet-green text-soviet-accent font-mono relative overflow-hidden flex flex-col">
+        <div className="h-screen w-screen bg-soviet-red text-soviet-accent font-mono relative overflow-hidden flex flex-col">
             {/* CRT Overlay Effects */}
             <div className="crt-screen pointer-events-none fixed inset-0 z-50"></div>
 
@@ -26,8 +26,8 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                         </p>
                     </div>
                     <div className="hidden md:block text-right">
-                        <p className="text-xs text-crt-green">SYSTEM STATUS: ONLINE</p>
-                        <p className="text-xs text-crt-green">ENCRYPTION: MAX</p>
+                        <p className="text-xs text-soviet-red">SYSTEM STATUS: ONLINE</p>
+                        <p className="text-xs text-soviet-red">ENCRYPTION: MAX</p>
                     </div>
                 </header>
 
@@ -35,7 +35,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                     {children}
                 </div>
 
-                <footer className="mt-4 md:mt-8 border-t border-soviet-green pt-4 text-center text-xs opacity-60 shrink-0">
+                <footer className="mt-4 md:mt-8 border-t border-soviet-red pt-4 text-center text-xs opacity-60 shrink-0">
                     <p>UNAUTHORIZED ACCESS IS STRICTLY PROHIBITED. VIOLATORS WILL BE PROSECUTED.</p>
                     <p className="mt-1 font-sans">© 198X SOVIET UNION</p>
                 </footer>

@@ -77,39 +77,39 @@ function App() {
 
             <div
               onClick={() => setCurrentView('chronicle')}
-              className="border border-soviet-green p-4 bg-black/40 hover:bg-black/60 transition-colors cursor-pointer group h-48 flex flex-col justify-between"
+              className="border border-soviet-red p-4 bg-black/40 hover:bg-black/60 transition-colors cursor-pointer group h-48 flex flex-col justify-between"
             >
               <div>
                 <h3 className="text-xl text-soviet-red font-stencil mb-2 group-hover:text-soviet-accent group-hover:underline decoration-soviet-accent underline-offset-4">{t('dashboard.chronicle.title')}</h3>
                 <p className="text-sm text-soviet-paper/80">{t('dashboard.chronicle.desc')}</p>
               </div>
-              <div className="text-right text-xs text-soviet-green group-hover:text-soviet-accent opacity-50 font-mono">
+              <div className="text-right text-xs text-soviet-red group-hover:text-soviet-accent opacity-50 font-mono">
                             // ACCESS_LEVEL: 3
               </div>
             </div>
 
             <div
               onClick={() => setCurrentView('map')}
-              className="border border-soviet-green p-4 bg-black/40 hover:bg-black/60 transition-colors cursor-pointer group h-48 flex flex-col justify-between"
+              className="border border-soviet-red p-4 bg-black/40 hover:bg-black/60 transition-colors cursor-pointer group h-48 flex flex-col justify-between"
             >
               <div>
                 <h3 className="text-xl text-soviet-red font-stencil mb-2 group-hover:text-soviet-accent group-hover:underline decoration-soviet-accent underline-offset-4">{t('dashboard.map.title')}</h3>
                 <p className="text-sm text-soviet-paper/80">{t('dashboard.map.desc')}</p>
               </div>
-              <div className="text-right text-xs text-soviet-green group-hover:text-soviet-accent opacity-50 font-mono">
+              <div className="text-right text-xs text-soviet-red group-hover:text-soviet-accent opacity-50 font-mono">
                             // ACCESS_LEVEL: 9
               </div>
             </div>
 
             <div
               onClick={() => setCurrentView('personnel')}
-              className="border border-soviet-green p-4 bg-black/40 hover:bg-black/60 transition-colors cursor-pointer group h-48 flex flex-col justify-between"
+              className="border border-soviet-red p-4 bg-black/40 hover:bg-black/60 transition-colors cursor-pointer group h-48 flex flex-col justify-between"
             >
               <div>
                 <h3 className="text-xl text-soviet-red font-stencil mb-2 group-hover:text-soviet-accent group-hover:underline decoration-soviet-accent underline-offset-4">{t('dashboard.personnel.title')}</h3>
                 <p className="text-sm text-soviet-paper/80">{t('dashboard.personnel.desc')}</p>
               </div>
-              <div className="text-right text-xs text-soviet-green group-hover:text-soviet-accent opacity-50 font-mono">
+              <div className="text-right text-xs text-soviet-red group-hover:text-soviet-accent opacity-50 font-mono">
                             // ACCESS_LEVEL: 4
               </div>
             </div>
@@ -123,7 +123,7 @@ function App() {
       <LanguageSwitcher />
       {!isAuthenticated ? (
         <div className="flex flex-col items-center justify-center h-[60vh] border-2 border-soviet-red p-8 bg-black/20 backdrop-blur-sm relative z-10">
-          <h2 className="text-2xl font-mono text-crt-green mb-6 typing-effect text-center">{t('login.title')}</h2>
+          <h2 className="text-2xl font-mono text-soviet-red mb-6 typing-effect text-center">{t('login.title')}</h2>
 
           <div className="w-full max-w-md space-y-4">
             <div className="flex flex-col space-y-2">
@@ -132,7 +132,7 @@ function App() {
                 type="password"
                 value={passcode}
                 onChange={(e) => setPasscode(e.target.value)}
-                className={`bg-black border ${error ? 'border-red-500' : 'border-soviet-green'} text-crt-green p-2 focus:outline-none focus:border-soviet-red w-full font-mono text-xl tracking-widest placeholder-soviet-green/30`}
+                className={`bg-black border ${error ? 'border-red-500' : 'border-soviet-red'} text-soviet-red p-2 focus:outline-none focus:border-soviet-red w-full font-mono text-xl tracking-widest placeholder-soviet-red/30`}
                 placeholder={t('login.placeholder')}
                 onKeyDown={(e) => { if (e.key === 'Enter') handleLogin(); }}
               />

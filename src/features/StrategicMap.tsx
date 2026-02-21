@@ -21,7 +21,7 @@ const StrategicMap: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                 </h2>
                 <div className="flex items-center space-x-4 w-full md:w-auto justify-between md:justify-end">
                     <div className="text-right font-mono text-sm opacity-80">
-                        OP-CLOCK: <span className="text-soviet-green">{currentTime.toISOString().split('T')[1].split('.')[0]} Z</span>
+                        OP-CLOCK: <span className="text-soviet-red">{currentTime.toISOString().split('T')[1].split('.')[0]} Z</span>
                     </div>
                     <button onClick={onBack} className="text-xs md:text-sm font-bold text-soviet-red border border-soviet-red hover:bg-soviet-red hover:text-black transition-colors px-4 py-1 uppercase tracking-wider bg-black/50 shrink-0">
                         {t('global.return')}

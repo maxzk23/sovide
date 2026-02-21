@@ -718,7 +718,7 @@ const PersonnelArchive: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                         </motion.div>
                     ) : (
                         <div className="h-full flex items-center justify-center border-2 border-dashed border-soviet-red/30 opacity-50">
-                            <p className="text-soviet-green font-stencil text-xl">{t('personnel.select')}</p>
+                            <p className="text-soviet-red font-stencil text-xl">{t('personnel.select')}</p>
                         </div>
                     )}
                 </div>

@@ -229,7 +229,7 @@ const RedArsenal: React.FC<{ onBack: () => void }> = ({ onBack }) => {
                                 <span className="font-bold text-lg">{weapon.name}</span>
                                 <span className="text-xs opacity-70 border border-current px-1">{t(weapon.type as any)}</span>
                             </div>
-                            <p className={`text-xs mt-2 font-mono ${selectedWeapon?.id === weapon.id ? 'text-soviet-paper/80' : 'text-soviet-green'}`}>
+                            <p className={`text-xs mt-2 font-mono ${selectedWeapon?.id === weapon.id ? 'text-soviet-paper/80' : 'text-soviet-paper/50'}`}>
                                 {t('arsenal.ref')} {weapon.id.toUpperCase()}
                             </p>
                         </motion.div>
